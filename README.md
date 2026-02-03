@@ -1,2 +1,1 @@
-# twitch-follower-bot
-twitch auto follower bot
+See repository documentation.

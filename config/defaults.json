@@ -1,0 +1,5 @@
+{
+  "maxFollows": 50,
+  "minDelayMs": 4000,
+  "maxDelayMs": 9000
+}
